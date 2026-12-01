@@ -33,7 +33,7 @@ A avaliação também utilizou as métricas Precision, Recall e F1-score para an
 
 ## Arquivos
 
-- `classificacao_generos_videogames.ipynb`: notebook contendo o desenvolvimento, códigos e resultados.
+- `classificacao_genero_videogames.ipynb`: notebook contendo o desenvolvimento, códigos e resultados.
 - `vgsales.csv`: conjunto de dados utilizado no projeto.
 
 ## Conclusão
